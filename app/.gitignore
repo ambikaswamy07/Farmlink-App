@@ -1,0 +1,17 @@
+node_modules/
+.expo/
+.expo-shared/
+dist/
+build/
+web-build/
+android/
+ios/
+.vscode/
+*.log
+.env
+.env.local
+.env.*.local
+.DS_Store
+.gradle/
+*.keystore
+*.jks
